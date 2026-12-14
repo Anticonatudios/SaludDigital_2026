@@ -98,9 +98,6 @@ Se generarán los siguientes reportes analíticos:
 4. Reporte tabular: promedio de montos por distrito.
 
 ## 🌐 Versionamiento
-
-El control de versiones se realiza mediante Git y GitHub, permitiendo registrar los cambios realizados durante el desarrollo del proyecto.
-
 Ejemplo de flujo de trabajo:
 
 ```bash
